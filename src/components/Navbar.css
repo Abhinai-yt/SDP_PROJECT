@@ -1,0 +1,25 @@
+.navbar {
+  background: linear-gradient(to right, #ffafbd, #ffc3a0);
+  height: 60px;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;   /* EVEN spacing */
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.navbar a {
+  color: #4b0082;                 /* Purple text */
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 8px 16px;              /* Add spacing */
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+.navbar a:hover {
+  background-color: rgba(0,0,0,0.1);
+  color: #000;
+}
